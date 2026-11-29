@@ -218,7 +218,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = ({
         <ul className="sb-socials" aria-label="Social profiles">
           <li className="sb__item">
             <a
-              href="https://github.com/meakashu"
+              href="https://github.com/akashkumarsinghranchi"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Akash Kumar Singh on GitHub"

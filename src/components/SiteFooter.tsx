@@ -35,7 +35,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ onScrollToTop, onNavigat
         <a href="#work" onClick={handleLinkClick('#work')}>Work</a>
         <a href="#achievements-gallery" onClick={handleLinkClick('#achievements-gallery')}>Gallery (49)</a>
         <a href="https://dilwado.com" target="_blank" rel="noopener noreferrer">Dilwado</a>
-        <a href="https://github.com/meakashu" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/akashkumarsinghranchi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="/akash_kumar_singh_cv_2026.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
         <a href="#top" onClick={handleTopClick}>Top ↑</a>
       </nav>

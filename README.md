@@ -1,20 +1,47 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Akash Kumar Singh — Portfolio & FlowFest 2026
 
-# Run and deploy your AI Studio app
+> Creative Developer, Full-Stack & AI/ML Engineer, Founder & CEO @ Dilwado.com
 
-This contains everything you need to run your app locally.
+[![GitHub](https://img.shields.io/badge/GitHub-akashkumarsinghranchi-black?style=flat&logo=github)](https://github.com/akashkumarsinghranchi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akash%20Kumar%20Singh-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/akash-kumar-singh-883377273/)
+[![Dilwado.com](https://img.shields.io/badge/Platform-Dilwado.com-orange)](https://dilwado.com)
 
-View your app in AI Studio: https://ai.studio/apps/498da77e-fdc6-42df-a98b-0e56580ef1e8
+An award-winning, interactive portfolio combining retro-brutalist motion design, WebGL particle waves, AI chatbot integration, and FlowFest 2026 interactive showcases.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## ⚡ Tech Stack & Architecture
 
+- **Core:** React 19, TypeScript, Vite
+- **Styling:** Tailwind CSS, Custom Retro-Brutalist Design Tokens
+- **Motion & 3D:** GSAP, ScrollTrigger, Lenis Smooth Scroll, Canvas Waves
+- **AI Integration:** Google GenAI SDK, WebLLM Local In-Browser Neural Model
+- **Testing:** Node.js native test runner via `tsx`
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🚀 Quick Start
+
+```bash
+# 1. Clone repository
+git clone git@github.com:akashkumarsinghranchi/portfolio.git
+
+# 2. Install dependencies
+npm install
+
+# 3. Start local development server
+npm run dev
+
+# 4. Production build & lint
+npm run lint
+npm run build
+```
+
+---
+
+## 👤 Author
+
+**Akash Kumar Singh**
+- **GitHub:** [@akashkumarsinghranchi](https://github.com/akashkumarsinghranchi)
+- **Email:** `dilwadodotcom@gmail.com`
+- **Location:** Ranchi, Jharkhand, India
