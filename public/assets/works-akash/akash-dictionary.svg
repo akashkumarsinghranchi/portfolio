@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1082" height="636" viewBox="0 0 1082 636">
+  <rect width="1082" height="636" fill="#d2f7f1"/>
+  <g stroke="#160000" stroke-opacity="0.07" stroke-width="1.5">
+    <line x1="0" y1="127" x2="1082" y2="127"/><line x1="0" y1="254" x2="1082" y2="254"/>
+    <line x1="0" y1="381" x2="1082" y2="381"/><line x1="0" y1="508" x2="1082" y2="508"/>
+    <line x1="270" y1="0" x2="270" y2="636"/><line x1="541" y1="0" x2="541" y2="636"/><line x1="811" y1="0" x2="811" y2="636"/>
+  </g>
+  <rect x="22" y="22" width="1038" height="592" rx="26" fill="#fffefb" fill-opacity="0.72" stroke="#160000" stroke-width="4"/>
+  <circle cx="945" cy="145" r="88" fill="#2ec4b6" fill-opacity="0.28" stroke="#160000" stroke-width="3"/>
+  <circle cx="995" cy="215" r="52" fill="#f3a20f" fill-opacity="0.45" stroke="#160000" stroke-width="3"/>
+  <rect x="64" y="54" width="490" height="46" rx="23" fill="#2ec4b6" stroke="#160000" stroke-width="3"/>
+  <text x="309" y="84" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="800" letter-spacing="1.5" fill="#160000">ANDROID KOTLIN · 50K+ WORDS</text>
+  <text x="64" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="70" font-weight="900" letter-spacing="-1.5" fill="#160000">Akash Dictionary</text>
+  <text x="64" y="232" font-family="Georgia, serif" font-size="30" font-style="italic" font-weight="700" fill="#160000">Words with Soul — Offline App</text>
+  <text x="64" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="500" fill="#160000" opacity="0.9">Delightful native Kotlin dictionary with 50,000+</text>
+  <text x="64" y="324" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="500" fill="#160000" opacity="0.9">offline entries enriching definitions with history &amp;</text>
+  <line x1="64" y1="354" x2="1010" y2="354" stroke="#160000" stroke-width="2.5" stroke-dasharray="9 7"/>
+  <text x="64" y="392" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#160000">• 50,000+ offline word entries</text>
+  <text x="64" y="430" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#160000">• Emotional &amp; historical word context</text>
+  <text x="64" y="468" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" fill="#160000">• Pure Native Android Kotlin UI</text>
+  <rect x="64" y="528" width="294" height="52" rx="26" fill="#160000" stroke="#160000" stroke-width="3"/>
+  <text x="211" y="561" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800" fill="#f3ecd2">Android</text>
+  <rect x="380" y="528" width="294" height="52" rx="26" fill="#fffefb" stroke="#160000" stroke-width="3"/>
+  <text x="527" y="561" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800" fill="#160000">Kotlin</text>
+  <rect x="696" y="528" width="294" height="52" rx="26" fill="#fffefb" stroke="#160000" stroke-width="3"/>
+  <text x="843" y="561" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="800" fill="#160000">50K+ Words</text>
+</svg>

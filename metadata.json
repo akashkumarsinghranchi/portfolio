@@ -1,0 +1,8 @@
+{
+  "name": "AW × FlowFest 2025 — Creative Developer Portfolio",
+  "description": "Merged interactive creative developer portfolio combining procedural Perlin waves, kinetic typography, 3D work tunnels, and the interactive FlowFest 2025 showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

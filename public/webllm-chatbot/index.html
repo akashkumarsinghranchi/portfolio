@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WebLLM Chatbot - Akash's Portfolio</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; }
+    body { margin: 0; display: grid; place-items: center; min-height: 100vh; background: #f6f7f9; }
+    .app { width: min(900px, 95vw); background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.08); overflow: hidden; }
+    header { padding: 16px 20px; border-bottom: 1px solid #eee; font-weight: 600; }
+    #log { height: 60vh; overflow: auto; padding: 16px 20px; line-height: 1.5; }
+    .msg { padding: 10px 12px; border-radius: 12px; margin: 8px 0; width: fit-content; max-width: 80%; white-space: pre-wrap; }
+    .you { background: #eef2ff; margin-left: auto; }
+    .bot { background: #f1f5f9; }
+    form { display: flex; gap: 10px; padding: 16px 20px; border-top: 1px solid #eee; }
+    input, button { font-size: 16px; }
+    input { flex: 1; padding: 12px 14px; border-radius: 10px; border: 1px solid #ccd; }
+    button { padding: 12px 16px; border-radius: 10px; border: 1px solid #3333; background: #111; color: white; cursor: pointer; }
+    button[disabled] { opacity: .6; cursor: not-allowed; }
+    .small { opacity: .7; font-size: 12px; padding: 0 20px 16px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>Chatbot (WebLLM • runs in your browser)</header>
+    <div id="log"></div>
+    <form id="chat">
+      <input id="inp" placeholder="Ask me anything…" />
+      <button id="send">Send</button>
+    </form>
+    <div class="small">
+      Tip: Best on Chrome/Edge with WebGPU. First load of the model may take a minute.
+    </div>
+  </div>
+
+  <script type="module">
+    import { CreateWebWorkerMLCEngine } from "https://unpkg.com/@mlc-ai/web-llm";
+
+    // Choose a small model first; you can switch to a bigger one later.
+    const MODEL_NAME = "Qwen2.5-1.5B-Instruct-q4f16_1-MLC";
+
+    const log = document.getElementById("log");
+    const form = document.getElementById("chat");
+    const inp = document.getElementById("inp");
+    const sendBtn = document.getElementById("send");
+
+    function addMsg(text, who="bot") {
+      const div = document.createElement("div");
+      div.className = "msg " + (who === "you" ? "you" : "bot");
+      div.textContent = text;
+      log.appendChild(div);
+      log.scrollTop = log.scrollHeight;
+      return div;
+    }
+
+    sendBtn.disabled = true;
+    const info = addMsg("Loading model: " + MODEL_NAME + " …");
+    const engine = await CreateWebWorkerMLCEngine(MODEL_NAME, {
+      initProgressCallback: (p) => { info.textContent = "Loading… " + Math.round(p.progress*100) + "%"; }
+    });
+    info.textContent = "Ready ✔";
+
+    const history = [];
+
+    async function ask(text) {
+      const you = addMsg(text, "you");
+      const bot = addMsg("…", "bot");
+      sendBtn.disabled = true;
+
+      history.push({ role: "user", content: text });
+
+      let out = "";
+      await engine.chat.completions.create({
+        messages: history,
+        stream: true,
+        onChunk: (chunk) => {
+          const d = chunk.choices?.[0]?.delta?.content || "";
+          out += d; bot.textContent = out;
+          log.scrollTop = log.scrollHeight;
+        }
+      });
+
+      history.push({ role: "assistant", content: out });
+      sendBtn.disabled = false;
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = inp.value.trim();
+      if (!q) return;
+      inp.value = "";
+      ask(q);
+    });
+  </script>
+</body>
+</html>
+
